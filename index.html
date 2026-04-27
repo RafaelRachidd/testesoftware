@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Software Testing - Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Validação de Sistema</h2>
+        
+        <input type="text" id="nome" placeholder="Nome completo">
+        <span id="erro-nome" class="erro"></span>
+
+        <input type="email" id="email" placeholder="E-mail profissional">
+        <span id="erro-email" class="erro"></span>
+
+        <input type="number" id="idade" placeholder="Idade">
+        <span id="erro-idade" class="erro"></span>
+
+        <button onclick="validarFormulario()">Verificar Sistema</button>
+        
+        <p id="feedback-final"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
